@@ -68,7 +68,7 @@ export default function Home() {
       return (
         <NameInputView
           quiz = {selectedQuize}
-          oncancle = {handleCanslNameInput}
+          onCancel = {handleCanslNameInput}
           onSubmit = {handleNameSubmit}
         />
     );

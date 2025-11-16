@@ -18,7 +18,8 @@ function QuizCard({id , name , icon , questionCount , onStart} : QuizCardProps) 
                 <h2 className='text-5xl mb-4'>{name}</h2>
 
                 <p className='text-gray-500'>{questionCount}</p>
-                <p>gfvhfgchch</p>
+                
+                <button className='btn-primary mt-5'> start Quiz</button>
             </div>
         </div>
     )
